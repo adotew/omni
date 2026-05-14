@@ -1,0 +1,24 @@
+name: Omni
+targets:
+  Omni:
+    type: application
+    platform: macOS
+    deploymentTarget: "26.0"
+    sources:
+      - path: Omni
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.omni.app
+        INFOPLIST_FILE: Omni/Info.plist
+        CODE_SIGN_ENTITLEMENTS: Omni/Omni.entitlements
+        SWIFT_VERSION: "6.0"
+        MACOSX_DEPLOYMENT_TARGET: "26.0"
+    info:
+      path: Omni/Info.plist
+      properties:
+        LSUIElement: true
+        CFBundleName: Omni
+        CFBundleDisplayName: Omni
+        CFBundleIdentifier: com.omni.app
+        CFBundleVersion: "1.0.0"
+        CFBundleShortVersionString: "1.0.0"
